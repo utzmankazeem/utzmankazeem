@@ -8,7 +8,7 @@ I secure applications, APIs and identities in regulated financial environments, 
 - 🛡️ &nbsp;Day-to-day stack: **Imperva WAF/WAAP & DAM**, **One Identity Safeguard (PAM/IAM)**, Harmony Email, SentinelOne, Zscaler, Darktrace
 - 🤖 &nbsp;Learning: **RAG, MCP & agentic workflows**, Prompt Security for GenAI, AI-assisted development inside a reviewed SDLC
 - 💬 &nbsp;Ask me about **API security / OWASP Top 10**, **PAM & identity**, or **Node / Nest / Express / React**
-- 👨‍💻 &nbsp;Portfolio: [kazeem-professional-portfolio.onrender.com](https://kazeem-professional-portfolio.onrender.com/)
+- 👨‍💻 &nbsp;Portfolio: [utzmankazeem.com](https://kazeem-professional-portfolio.onrender.com/)
 - 🏅 &nbsp;**Imperva Application Security Certification (IASC)**, 2025 · ALX AI for Developers, 2025
 
 📕 &nbsp;**Latest Posts**
