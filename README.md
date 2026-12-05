@@ -5,7 +5,7 @@ I am a Software & Cybersecurity Engineer :rofl:
 - 🔭 &nbsp;I’m currently working on something cool :wink:
 - 🌱 &nbsp;Coding with ai, and using some cool stuffs
 - 💬 &nbsp;Ask me about anything related to Javascript/Node/Nest or React/Express
-- 👨‍💻 &nbsp;Read more about my projects at [utzmankazeem.com](https://www.polywork.com/utzmankazeem)
+- 👨‍💻 &nbsp;Read more about my projects at [utzmankazeem.com](https://kazeem-professional-portfolio.onrender.com/)
 
 📕 &nbsp;**Latest Blog Posts**
 
